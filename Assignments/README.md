@@ -14,3 +14,4 @@ Selected C++ exercises from the course.
 | 3 | `Subset_Check.cpp` | Checks whether every element of one array appears in another |
 | 4 | `Pascal_Triangle.cpp` | Pascal's triangle with every m-th row replaced by its sum |
 | 4 | `Factorion.cpp` | n-th number equal to the sum of the factorials of its digits |
+| 4 | `Date_to_Seconds.cpp` | Converts a date and time to seconds since 1970 |
