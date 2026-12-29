@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-	int a[100],b[100],i,j,count,n,m;
+	int a[100],b[100],i,j,count=0,n,m;
 	cin>>n>>m;
 	for(i=0;i<n;i++)
 	  cin>>a[i];
